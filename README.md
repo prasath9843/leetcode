@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/prasath9843/leetcode/tree/master/0038-count-and-say) |
 | [0044-wildcard-matching](https://github.com/prasath9843/leetcode/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/prasath9843/leetcode/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/prasath9843/leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/prasath9843/leetcode/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/prasath9843/leetcode/tree/master/0068-text-justification) |
 | [0076-minimum-window-substring](https://github.com/prasath9843/leetcode/tree/master/0076-minimum-window-substring) |
