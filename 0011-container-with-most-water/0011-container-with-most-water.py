@@ -1,18 +1,13 @@
 class Solution:
-    def maxArea(self, height: List[int]) -> int:
-        left, right = 0, len(height) - 1
-        max_area = 0
-
-        while left < right:
-            # Calculate the current area
-            width = right - left
-            curr_area = min(height[left], height[right]) * width
-            max_area = max(max_area, curr_area)
-
-            # Move the pointer pointing to the shorter line
-            if height[left] < height[right]:
-                left += 1
+    def maxArea(self, height: list[int]) -> int:
+        l=0
+        r=len(height)-1
+        maximum=0
+        while l<r:
+            area=(r-l)*min(height[r],height[l])
+            maximum=max(maximum,area)
+            if height[l]<height[r]:
+                l+=1
             else:
-                right -= 1
-
-        return max_area
+                r-=1
+        return maximum
